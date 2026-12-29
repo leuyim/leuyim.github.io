@@ -35,7 +35,7 @@
 - **Stack:** JavaScript, Python `3.8+`, Linux Cockpit `180–362+`, 6 languages, MIT License
 - **Summary:** Standalone zero-CDN media browser, file manager, and 50 MiB streaming code editor for Linux Cockpit. Requires no Node.js runtime and no dependency on `cockpit-files`. Provides cached `ffmpeg` thumbnails, zoomable lightbox, seekable HTML5 video/audio players with `ffprobe` metadata, and OWASP Top 10 hardening.
 
-## 4. cockpit-DW-terminal (`v1.2.0`)
+## 4. cockpit-DW-terminal (`v1.2.1`)
 - **Repository:** `https://github.com/leuyim/cockpit-DW-terminal`
 - **Live Site:** `https://leuyim.github.io/cockpit-DW-terminal/`
 - **LLM Context:** `https://leuyim.github.io/cockpit-DW-terminal/llms.txt`
