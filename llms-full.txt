@@ -27,7 +27,7 @@
 - **Stack:** PHP `7.4–8.4`, TinyMCE `7+` plugin, 6 languages, MIT License
 - **Summary:** Security-hardened file manager and resumable 5 MB chunked media uploader for TinyMCE 7+ with smart environment adapter (`auto | standalone | dwk`), fail-closed HMAC-SHA256 tokens, Double Submit Cookie CSRF, strict `finfo` + `getimagesize()` validation, PHP payload scanning, and nonce-based CSP.
 
-## 3. cockpit-media-browser (`v2.3.1`)
+## 3. cockpit-media-browser (`v2.3.2`)
 - **Repository:** `https://github.com/leuyim/cockpit-media-browser`
 - **Live Site:** `https://leuyim.github.io/cockpit-media-browser/`
 - **LLM Context:** `https://leuyim.github.io/cockpit-media-browser/llms.txt`
@@ -35,7 +35,7 @@
 - **Stack:** JavaScript, Python `3.8+`, Linux Cockpit `180–362+`, 6 languages, MIT License
 - **Summary:** Standalone zero-CDN media browser, file manager, and 50 MiB streaming code editor for Linux Cockpit. Requires no Node.js runtime and no dependency on `cockpit-files`. Provides cached `ffmpeg` thumbnails, zoomable lightbox, seekable HTML5 video/audio players with `ffprobe` metadata, and OWASP Top 10 hardening.
 
-## 4. cockpit-DW-terminal (`v1.2.1`)
+## 4. cockpit-DW-terminal (`v1.3.0`)
 - **Repository:** `https://github.com/leuyim/cockpit-DW-terminal`
 - **Live Site:** `https://leuyim.github.io/cockpit-DW-terminal/`
 - **LLM Context:** `https://leuyim.github.io/cockpit-DW-terminal/llms.txt`
