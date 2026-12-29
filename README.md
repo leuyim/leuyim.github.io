@@ -10,5 +10,5 @@ Official homepage, repository directory, and SEO/AEO/GEO hub for all public open
 1. **[Dim-Works-Kernel](https://github.com/leuyim/Dim-Works-Kernel)** (`v6.0058`) — [Live Docs](https://leuyim.github.io/Dim-Works-Kernel/)
 2. **[iFmup](https://github.com/leuyim/iFmup)** (`v4.0.3`, MIT) — [Live Site](https://leuyim.github.io/iFmup/) · [Packagist](https://packagist.org/packages/leuyim/ifmup)
 3. **[cockpit-media-browser](https://github.com/leuyim/cockpit-media-browser)** (`v2.3.1`, MIT) — [Live Site](https://leuyim.github.io/cockpit-media-browser/)
-4. **[cockpit-DW-terminal](https://github.com/leuyim/cockpit-DW-terminal)** (`v1.0.0`, MIT) — [Live Site](https://leuyim.github.io/cockpit-DW-terminal/)
+4. **[cockpit-DW-terminal](https://github.com/leuyim/cockpit-DW-terminal)** (`v1.1.0`, MIT) — [Live Site](https://leuyim.github.io/cockpit-DW-terminal/)
 5. **[GraphAxis](https://github.com/leuyim/graphaxis)** (`v1.7.0`, MIT) — [Live Site](https://leuyim.github.io/graphaxis/)
