@@ -43,7 +43,7 @@
 - **Stack:** Zero-CDN Rollup single minified bundle (`443 KB`), `xterm.js` v5 + WebGL/Canvas, `tmux`/PTY, 8 TrueColor themes, 6 languages, MIT License
 - **Summary:** Persistent `tmux`/PTY WebGL terminal plugin for Linux Cockpit (`180–362+`, AlmaLinux/Rocky/RHEL/Fedora/Ubuntu/Debian/openSUSE/Arch). Features roll-up zen toolbar (`F11`), up to 50,000-line scrollback with `.log` export, Smart `Ctrl+C`, Copy-on-Select, configurable Right-Click, Mouse mode toggle, OSC 52 clipboard, multi-line paste confirmation guard, `RO`/`USER`/`ADMIN` role modes, and OWASP Top 10 hardening (zero `sh -c`, strict `argv` arrays, regex-validated session names, strict CSP).
 
-## 5. GraphAxis (`v1.7.0`)
+## 5. GraphAxis (`v1.8.0`)
 - **Repository:** `https://github.com/leuyim/graphaxis`
 - **Live Site:** `https://leuyim.github.io/graphaxis/`
 - **LLM Context:** `https://leuyim.github.io/graphaxis/llms.txt`

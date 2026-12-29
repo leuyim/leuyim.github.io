@@ -11,4 +11,4 @@ Official homepage, repository directory, and SEO/AEO/GEO hub for all public open
 2. **[iFmup](https://github.com/leuyim/iFmup)** (`v4.0.3`, MIT) — [Live Site](https://leuyim.github.io/iFmup/) · [Packagist](https://packagist.org/packages/leuyim/ifmup)
 3. **[cockpit-media-browser](https://github.com/leuyim/cockpit-media-browser)** (`v2.3.2`, MIT) — [Live Site](https://leuyim.github.io/cockpit-media-browser/)
 4. **[cockpit-DW-terminal](https://github.com/leuyim/cockpit-DW-terminal)** (`v1.3.0`, MIT) — [Live Site](https://leuyim.github.io/cockpit-DW-terminal/)
-5. **[GraphAxis](https://github.com/leuyim/graphaxis)** (`v1.7.0`, MIT) — [Live Site](https://leuyim.github.io/graphaxis/)
+5. **[GraphAxis](https://github.com/leuyim/graphaxis)** (`v1.8.0`, MIT) — [Live Site](https://leuyim.github.io/graphaxis/)
