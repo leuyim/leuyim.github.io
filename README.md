@@ -1,13 +1,13 @@
-# leuyim.github.io
+# Dim Works Open Source Hub (`leuyim.github.io`)
 
-Public open-source portfolio and SEO/AEO/GEO hub for **Oliver Leuyim Angel** ([`@leuyim`](https://github.com/leuyim) · [Dim Works](https://www.dimworks.org)).
+Official homepage, repository directory, and SEO/AEO/GEO hub for all public open-source projects built by **[Dim Works](https://www.dimworks.org)** / Oliver Leuyim Angel ([`@leuyim`](https://github.com/leuyim)).
 
-- **Live Site:** <https://leuyim.github.io/>
-- **Sitemap:** <https://leuyim.github.io/sitemap.xml>
+- **Live Portal:** <https://leuyim.github.io/>
+- **Master Sitemap:** <https://leuyim.github.io/sitemap.xml>
 - **LLM Context:** <https://leuyim.github.io/llms.txt> · <https://leuyim.github.io/llms-full.txt>
 
-Indexes the four flagship original repositories:
-1. [GraphAxis](https://github.com/leuyim/graphaxis) — [Pages](https://leuyim.github.io/graphaxis/)
-2. [iFmup](https://github.com/leuyim/iFmup)
-3. [cockpit-media-browser](https://github.com/leuyim/cockpit-media-browser)
-4. [Dim-Works-Kernel](https://github.com/leuyim/Dim-Works-Kernel) — [Docs](https://leuyim.github.io/Dim-Works-Kernel/)
+## Indexed Public Repositories
+1. **[Dim-Works-Kernel](https://github.com/leuyim/Dim-Works-Kernel)** (`v6.0058`) — [Live Docs](https://leuyim.github.io/Dim-Works-Kernel/)
+2. **[iFmup](https://github.com/leuyim/iFmup)** (`v4.0.3`, MIT) — [Live Site](https://leuyim.github.io/iFmup/) · [Packagist](https://packagist.org/packages/leuyim/ifmup)
+3. **[cockpit-media-browser](https://github.com/leuyim/cockpit-media-browser)** (`v2.3.1`, MIT) — [Live Site](https://leuyim.github.io/cockpit-media-browser/)
+4. **[GraphAxis](https://github.com/leuyim/graphaxis)** (`v1.7.0`, MIT) — [Live Site](https://leuyim.github.io/graphaxis/)

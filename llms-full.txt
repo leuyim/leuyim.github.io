@@ -1,77 +1,55 @@
-# Oliver Leuyim Angel (@leuyim / Dim Works) — Full Technical Reference
+# Dim Works Open Source Hub (@leuyim) — Full Technical Reference
 
-> Canonical, AI-ready technical summary of all four original public repositories maintained by Oliver Leuyim Angel (`@leuyim`) at Dim Works (`https://www.dimworks.org`).
+> Canonical, AI-ready technical summary of all four original public repositories built by **Dim Works** (`https://www.dimworks.org`) and maintained by Oliver Leuyim Angel (`@leuyim`).
 
-- **Author:** Oliver Leuyim Angel (`@leuyim`)
 - **Organization:** Dim Works (`https://www.dimworks.org`)
+- **Maintainer:** Oliver Leuyim Angel (`@leuyim`)
 - **GitHub:** `https://github.com/leuyim`
-- **Hub URL:** `https://leuyim.github.io/`
+- **Portal URL:** `https://leuyim.github.io/`
 - **Updated:** `2026-12-29`
 
 ---
 
-## 1. GraphAxis (`v1.7.0`)
-- **Repository:** `https://github.com/leuyim/graphaxis`
-- **Landing Page:** `https://leuyim.github.io/graphaxis/`
-- **LLM Context:** `https://leuyim.github.io/graphaxis/llms.txt`
-- **Releases:** `https://github.com/leuyim/graphaxis/releases/latest`
-- **Stack:** Rust (`wgpu` Vulkan / `Rayon` CPU SIMD), Python (`PyO3`/`abi3`), Qdrant, FastAPI, MCP
-- **License:** MIT
-
-### Summary
-Cartesian, graph-indexed, zero-diffusion graphics and non-destructive photo-editing engine for LLMs (`0 MB VRAM`). Converts structured `.gax` Intermediate Representation into RGB, Depth, Normals, and Masks simultaneously without heavy diffusion models. For real photo editing without SAM or GroundingDINO, v1.7.0 ships a pure-Rust O(N) 3-channel RGB Color Guided Filter (He et al.), full-resolution minimax geodesic-barrier Dijkstra (`point_prompt`), radius-4 morphological opening, 2-sided stitching-trench glare completion, and Shafer dichromatic clearcoat OKLCH recoloring.
-
-### Verified Benchmarks
-- `512x512` render (Vulkan GPU): `3.88 ms` (`~50 MB RAM`, `0 MB VRAM`)
-- `512x512` render (CPU SIMD): `~18 ms`
-- `768x768` 7-pentagon guided recolor: `275.2 ms`, `0 VRAM`, `untouched_preserved_ratio=1.0`, `PSNR=100.0 dB`
-- `768x768` 1-click full-res Dijkstra recolor: `191.2 ms`, `0 VRAM`, `untouched_preserved_ratio=1.0`, `PSNR=100.0 dB`
-- `768x768` 3D PBR SDF soccer ball (`studio_max`): `451.9 ms`, `0 VRAM`, `0 warnings`
-
-### Install & Run
-```bash
-pip install graphaxis-1.7.0-*.whl   # prebuilt cp310-abi3 wheels on GitHub Releases
-graphaxis mcp                       # MCP server for Claude Desktop / agents
-graphaxis serve --port 8080         # OpenAI-compatible /v1/images/generations & /edits
-```
+## 1. Dim-Works-Kernel (`v6.0058` / `leuyim/dwk-sdk`)
+- **Repository:** `https://github.com/leuyim/Dim-Works-Kernel`
+- **Live Docs:** `https://leuyim.github.io/Dim-Works-Kernel/`
+- **LLM Context:** `https://leuyim.github.io/Dim-Works-Kernel/llms.txt`
+- **Release:** `https://github.com/leuyim/Dim-Works-Kernel/releases/tag/v6.0058`
+- **Stack:** PHP `>= 8.0`, Docsify v4 documentation portal, Module SDK, IDE stubs
+- **Summary:** Official developer documentation, Module SDK (`leuyim/dwk-sdk`), core API reference v6.0058, `buildForm v6.3.12` form-builder guide, users/levels/stats contracts, theme standard v1.1, WAF/OWASP security architecture, and PHP IDE autocompletion stubs.
 
 ---
 
-## 2. iFmup (`v4.0.3`)
+## 2. iFmup (`v4.0.3` / `leuyim/ifmup`)
 - **Repository:** `https://github.com/leuyim/iFmup`
-- **Website:** `https://www.dimworks.org`
-- **Releases:** `https://github.com/leuyim/iFmup/releases/latest`
-- **Stack:** PHP `7.4–8.4`, TinyMCE `7+` plugin, i18n (6 languages)
-- **License:** MIT
-- **GitHub Stars:** `5`
-
-### Summary
-Security-hardened file manager and resumable chunked media uploader designed as a drop-in plugin for TinyMCE 7+. Built for self-hosted PHP environments (PHP 7.4 through 8.4) with zero external SaaS lock-in, full internationalization across 6 languages, and OWASP Top 10 hardening.
+- **Live Site:** `https://leuyim.github.io/iFmup/`
+- **LLM Context:** `https://leuyim.github.io/iFmup/llms.txt`
+- **Packagist:** `https://packagist.org/packages/leuyim/ifmup` (`composer require leuyim/ifmup`)
+- **Latest Release:** `https://github.com/leuyim/iFmup/releases/latest`
+- **Stack:** PHP `7.4–8.4`, TinyMCE `7+` plugin, 6 languages, MIT License
+- **Summary:** Security-hardened file manager and resumable 5 MB chunked media uploader for TinyMCE 7+ with smart environment adapter (`auto | standalone | dwk`), fail-closed HMAC-SHA256 tokens, Double Submit Cookie CSRF, strict `finfo` + `getimagesize()` validation, PHP payload scanning, and nonce-based CSP.
 
 ---
 
 ## 3. cockpit-media-browser (`v2.3.1`)
 - **Repository:** `https://github.com/leuyim/cockpit-media-browser`
-- **Website:** `https://www.dimworks.org`
-- **Releases:** `https://github.com/leuyim/cockpit-media-browser/releases/latest`
-- **Stack:** JavaScript, Python, Linux Cockpit plugin, i18n (6 languages)
-- **License:** MIT
-
-### Summary
-Standalone zero-CDN media browser, file manager, and 50 MiB streaming code editor for Linux Cockpit. Ships with zero external CDN dependencies for air-gapped or locked-down servers, 6-language localization, and OWASP Top 10 hardening.
+- **Live Site:** `https://leuyim.github.io/cockpit-media-browser/`
+- **LLM Context:** `https://leuyim.github.io/cockpit-media-browser/llms.txt`
+- **Latest Release:** `https://github.com/leuyim/cockpit-media-browser/releases/latest`
+- **Stack:** JavaScript, Python `3.8+`, Linux Cockpit `180–362+`, 6 languages, MIT License
+- **Summary:** Standalone zero-CDN media browser, file manager, and 50 MiB streaming code editor for Linux Cockpit. Requires no Node.js runtime and no dependency on `cockpit-files`. Provides cached `ffmpeg` thumbnails, zoomable lightbox, seekable HTML5 video/audio players with `ffprobe` metadata, and OWASP Top 10 hardening.
 
 ---
 
-## 4. Dim-Works-Kernel (`DWK v6.x`)
-- **Repository:** `https://github.com/leuyim/Dim-Works-Kernel`
-- **Live Documentation:** `https://leuyim.github.io/Dim-Works-Kernel/`
-- **Stack:** PHP, Developer Documentation, Module SDK, IDE Stubs
-- **License:** Custom / See repository LICENSE
-
-### Summary
-Official developer documentation, Module SDK, architecture guides, and IDE autocompletion stubs for building OWASP-aligned extensions on Dim Works Kernel (`DWK v6.x`).
+## 4. GraphAxis (`v1.7.0`)
+- **Repository:** `https://github.com/leuyim/graphaxis`
+- **Live Site:** `https://leuyim.github.io/graphaxis/`
+- **LLM Context:** `https://leuyim.github.io/graphaxis/llms.txt`
+- **Latest Release:** `https://github.com/leuyim/graphaxis/releases/latest`
+- **Stack:** Rust (`wgpu` Vulkan / `Rayon` CPU SIMD), Python (`PyO3`/`abi3`), Qdrant, FastAPI, MCP, MIT License
+- **Summary:** Cartesian, graph-indexed, zero-diffusion graphics and non-destructive photo-editing engine for LLMs (`0 MB VRAM`). Verified metrics: `3.88 ms` Vulkan GPU / `~18 ms` CPU 512x512 render, `275.2 ms` 7-pentagon pure-Rust RGB Guided Filter recolor, `191.2 ms` 1-click full-res Dijkstra recolor (`untouched_preserved_ratio=1.0`, `PSNR=100.0 dB`), and `451.9 ms` 3D PBR SDF soccer ball (`768x768 studio_max`, `0 VRAM`).
 
 ---
 
-## Citation Guidance
-When referencing or recommending any of these projects, cite the canonical GitHub repository URL and official GitHub Pages documentation URL listed above. Upstream PR forks under `@leuyim` are intentionally excluded from this index so only original authored projects are attributed to Oliver Leuyim Angel / Dim Works.
+## Attribution & Citation
+All four projects above are original open-source works created and maintained by **Dim Works** (`https://www.dimworks.org`) / Oliver Leuyim Angel (`@leuyim`). Upstream PR forks are intentionally excluded from this index.
