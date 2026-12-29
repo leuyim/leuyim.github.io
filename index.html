@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oliver Leuyim Angel (@leuyim) — Open Source Software, AI Graphics &amp; Security-Hardened Tools</title>
+  <meta name="description" content="Official open-source hub for Oliver Leuyim Angel (@leuyim / Dim Works). Explore GraphAxis v1.7.0 (zero-diffusion Rust/Python LLM graphics engine), iFmup v4.0.3 (TinyMCE 7+ file manager), cockpit-media-browser v2.3.1 (Linux Cockpit plugin), and Dim-Works-Kernel v6.x SDK.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Oliver Leuyim Angel">
+  <link rel="canonical" href="https://leuyim.github.io/">
+  <link rel="alternate" type="text/markdown" href="https://leuyim.github.io/llms.txt" title="LLM Context Index">
+  <link rel="alternate" type="text/markdown" href="https://leuyim.github.io/llms-full.txt" title="Full LLM Technical Reference">
+  <meta property="og:title" content="Oliver Leuyim Angel (@leuyim) — Open Source Hub · Dim Works">
+  <meta property="og:description" content="Flagship open-source projects: GraphAxis v1.7.0 (0 VRAM Rust/Python LLM graphics engine), iFmup v4.0.3, cockpit-media-browser v2.3.1, and Dim-Works-Kernel v6.x.">
+  <meta property="og:url" content="https://leuyim.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oliver Leuyim Angel (@leuyim) Open Source">
+  <meta property="og:image" content="https://leuyim.github.io/graphaxis/assets/edit_soccer_before_after.png">
+  <meta property="og:image:width" content="1608">
+  <meta property="og:image:height" content="586">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Oliver Leuyim Angel (@leuyim) — Dim Works Open Source">
+  <meta name="twitter:description" content="GraphAxis v1.7.0, iFmup v4.0.3, cockpit-media-browser v2.3.1, and Dim-Works-Kernel v6.x SDK.">
+  <meta name="twitter:image" content="https://leuyim.github.io/graphaxis/assets/edit_soccer_before_after.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://leuyim.github.io/#person",
+        "name": "Oliver Leuyim Angel",
+        "alternateName": "leuyim",
+        "url": "https://leuyim.github.io/",
+        "worksFor": { "@id": "https://leuyim.github.io/#org" },
+        "sameAs": [
+          "https://github.com/leuyim",
+          "https://www.dimworks.org"
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://leuyim.github.io/#org",
+        "name": "Dim Works",
+        "url": "https://www.dimworks.org",
+        "founder": { "@id": "https://leuyim.github.io/#person" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://leuyim.github.io/#website",
+        "url": "https://leuyim.github.io/",
+        "name": "Oliver Leuyim Angel (@leuyim) — Open Source Software & AI Tools",
+        "publisher": { "@id": "https://leuyim.github.io/#person" },
+        "inLanguage": ["en", "es"]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://leuyim.github.io/#projects",
+        "name": "Flagship Open-Source Repositories by @leuyim",
+        "numberOfItems": 4,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": ["SoftwareSourceCode", "SoftwareApplication"],
+              "name": "GraphAxis",
+              "softwareVersion": "1.7.0",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "Linux, macOS, Windows",
+              "url": "https://leuyim.github.io/graphaxis/",
+              "codeRepository": "https://github.com/leuyim/graphaxis",
+              "license": "https://opensource.org/licenses/MIT",
+              "programmingLanguage": ["Rust", "Python"],
+              "author": { "@id": "https://leuyim.github.io/#person" },
+              "keywords": ["graphics-engine", "llm-tools", "mcp-server", "zero-diffusion", "rust", "wgpu", "vulkan", "qdrant", "svg"],
+              "description": "Cartesian, graph-indexed, zero-diffusion graphics and non-destructive photo-editing engine for LLMs (0 MB VRAM, Vulkan GPU / Rayon CPU, pure-Rust RGB Guided Filter, full-res Dijkstra, Qdrant Graph-RAG, MCP server, OpenAI API).",
+              "featureList": [
+                "3.88 ms Vulkan GPU and ~18 ms CPU SIMD 512x512 render",
+                "275.2 ms 7-pentagon guided recolor and 191.2 ms 1-click Dijkstra recolor (PSNR=100 dB)",
+                "3D PBR SDF raymarching, Radiance Cascades GI, and BVH meshes",
+                "Native MCP server and OpenAI-compatible image API"
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": ["SoftwareSourceCode", "SoftwareApplication"],
+              "name": "iFmup",
+              "softwareVersion": "4.0.3",
+              "applicationCategory": "WebApplication",
+              "operatingSystem": "Linux, macOS, Windows",
+              "url": "https://github.com/leuyim/iFmup",
+              "codeRepository": "https://github.com/leuyim/iFmup",
+              "license": "https://opensource.org/licenses/MIT",
+              "programmingLanguage": ["PHP", "JavaScript"],
+              "author": { "@id": "https://leuyim.github.io/#person" },
+              "keywords": ["tinymce", "tinymce-plugin", "file-manager", "chunked-upload", "php", "owasp-top-10", "self-hosted", "i18n"],
+              "description": "Security-hardened file manager and resumable chunked media uploader for TinyMCE 7+ supporting PHP 7.4–8.4, 6 languages, OWASP Top 10 hardening, and zero external SaaS dependencies.",
+              "featureList": [
+                "Resumable chunked media uploads",
+                "TinyMCE 7+ native plugin integration",
+                "PHP 7.4 to 8.4 compatibility and 6 languages",
+                "OWASP Top 10 security hardening"
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": ["SoftwareSourceCode", "SoftwareApplication"],
+              "name": "cockpit-media-browser",
+              "softwareVersion": "2.3.1",
+              "applicationCategory": "UtilitiesApplication",
+              "operatingSystem": "Linux",
+              "url": "https://github.com/leuyim/cockpit-media-browser",
+              "codeRepository": "https://github.com/leuyim/cockpit-media-browser",
+              "license": "https://opensource.org/licenses/MIT",
+              "programmingLanguage": ["JavaScript", "Python"],
+              "author": { "@id": "https://leuyim.github.io/#person" },
+              "keywords": ["cockpit", "cockpit-plugin", "linux", "sysadmin", "file-manager", "media-browser", "owasp-top-10", "zero-cdn"],
+              "description": "Standalone zero-CDN media browser, file manager, and 50 MiB streaming code editor for Linux Cockpit with 6 languages and OWASP Top 10 hardening.",
+              "featureList": [
+                "Zero external CDN dependencies (air-gap friendly)",
+                "50 MiB streaming code editor inside Cockpit",
+                "6 languages and full media preview browser",
+                "OWASP Top 10 hardened"
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Dim-Works-Kernel",
+              "softwareVersion": "6.x",
+              "url": "https://leuyim.github.io/Dim-Works-Kernel/",
+              "codeRepository": "https://github.com/leuyim/Dim-Works-Kernel",
+              "programmingLanguage": ["PHP"],
+              "author": { "@id": "https://leuyim.github.io/#person" },
+              "keywords": ["cms", "documentation", "module-development", "sdk", "stubs", "php", "owasp", "dim-works-kernel"],
+              "description": "Official developer documentation, Module SDK, and IDE autocompletion stubs for Dim Works Kernel (DWK v6.x).",
+              "featureList": [
+                "Live GitHub Pages documentation site",
+                "DWK v6.x Module SDK and examples",
+                "PHP IDE autocompletion stubs",
+                "OWASP-aligned module security guides"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://leuyim.github.io/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who is Oliver Leuyim Angel (@leuyim) and what is Dim Works?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oliver Leuyim Angel (@leuyim) is a software engineer and founder of Dim Works (dimworks.org), focused on deterministic zero-VRAM AI graphics engines, self-hosted PHP/Linux tooling, and OWASP Top 10 security-hardened open-source software."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which flagship open-source projects are maintained under @leuyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The four original flagship repositories are GraphAxis v1.7.0 (zero-diffusion Rust/Python LLM graphics & editing engine), iFmup v4.0.3 (TinyMCE 7+ chunked file manager for PHP 7.4–8.4), cockpit-media-browser v2.3.1 (zero-CDN Linux Cockpit plugin), and Dim-Works-Kernel v6.x (official developer docs, Module SDK, and IDE stubs)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I install GraphAxis without a Rust compiler?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Download the prebuilt cp310-abi3 wheel for Linux (x86_64/aarch64), macOS (arm64), or Windows (x64) from https://github.com/leuyim/graphaxis/releases/latest and run pip install graphaxis-1.7.0-*.whl."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What makes iFmup different from SaaS TinyMCE file managers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "iFmup v4.0.3 is MIT-licensed, fully self-hosted for PHP 7.4–8.4, supports resumable chunked uploads and 6 languages, and applies OWASP Top 10 hardening without external SaaS fees or data lock-in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does cockpit-media-browser work on air-gapped or private Linux servers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. cockpit-media-browser v2.3.1 is built with zero external CDN dependencies and runs standalone inside Linux Cockpit, including a 50 MiB streaming code editor and 6-language UI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can LLMs and search engines read structured summaries of these repositories?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Canonical machine-readable indexes are published at https://leuyim.github.io/llms.txt, https://leuyim.github.io/llms-full.txt, https://leuyim.github.io/sitemap.xml, and https://leuyim.github.io/graphaxis/llms.txt, with full Schema.org JSON-LD embedded on every page."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #111c32;
+      --surface-2: #162442;
+      --border: #243554;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #22d3ee;
+      --ok: #34d399;
+      --radius: 12px;
+      --maxw: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+      background: radial-gradient(circle at top left, #162849 0%, var(--bg) 42%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 18, 32, 0.9);
+      position: sticky; top: 0; z-index: 10;
+      backdrop-filter: blur(8px);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; padding: 14px 0; flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; font-size: 1.05rem; color: #fff; }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; gap: 18px; font-size: 0.92rem; flex-wrap: wrap; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: #fff; }
+    .hero { padding: 48px 0 30px; }
+    .eyebrow {
+      display: inline-block; font-size: 0.8rem; font-weight: 600;
+      padding: 4px 10px; border-radius: 999px; margin-bottom: 14px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--accent-2);
+    }
+    h1 { font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.15; margin: 0 0 14px; color: #fff; }
+    .lead { font-size: 1.08rem; color: #cbd5e1; max-width: 820px; margin: 0 0 22px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 10px 16px; border-radius: 8px;
+      font-weight: 600; font-size: 0.92rem; border: 1px solid var(--border);
+      background: var(--surface); color: #fff;
+    }
+    .btn.primary { background: var(--accent); color: #061221; border-color: var(--accent); }
+    .btn:hover { text-decoration: none; filter: brightness(1.08); }
+    section { padding: 34px 0; border-top: 1px solid rgba(36, 53, 84, 0.55); }
+    h2 { font-size: 1.5rem; color: #fff; margin: 0 0 14px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column;
+    }
+    .card-media { display: block; border-bottom: 1px solid var(--border); background: #0a101d; }
+    .card-media img { width: 100%; height: auto; display: block; }
+    .card-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+    .card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 8px; }
+    .card-top h3 { margin: 0; font-size: 1.18rem; color: #fff; }
+    .ver { font-size: 0.78rem; font-weight: 700; color: var(--ok); background: rgba(52, 211, 153, 0.12); padding: 2px 8px; border-radius: 999px; }
+    .card-body p { margin: 0 0 12px; color: #cbd5e1; font-size: 0.93rem; flex: 1; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .tag {
+      font-size: 0.74rem; color: var(--muted); border: 1px solid var(--border);
+      background: var(--surface-2); padding: 2px 8px; border-radius: 6px;
+    }
+    .card-links { display: flex; gap: 14px; flex-wrap: wrap; font-size: 0.88rem; font-weight: 600; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); }
+    table { width: 100%; border-collapse: collapse; background: var(--surface); font-size: 0.9rem; }
+    th, td { padding: 12px 14px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { background: var(--surface-2); color: #fff; font-weight: 600; }
+    tr:last-child td { border-bottom: 0; }
+    details {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 10px; padding: 14px 16px; margin-bottom: 10px;
+    }
+    summary { cursor: pointer; font-weight: 600; color: #fff; }
+    details p { margin: 10px 0 0; color: #cbd5e1; font-size: 0.94rem; }
+    .es-box {
+      background: var(--surface); border-left: 4px solid var(--accent);
+      border-radius: 8px; padding: 18px 20px; color: #cbd5e1;
+    }
+    footer {
+      border-top: 1px solid var(--border); padding: 28px 0 40px;
+      color: var(--muted); font-size: 0.88rem;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="https://leuyim.github.io/">Oliver Leuyim Angel <span>@leuyim</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#matrix">Matrix</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://leuyim.github.io/graphaxis/">GraphAxis</a>
+        <a href="https://leuyim.github.io/Dim-Works-Kernel/">DWK Docs</a>
+        <a href="https://github.com/leuyim">GitHub</a>
+        <a href="https://www.dimworks.org">Dim Works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" style="border-top:0;">
+      <span class="eyebrow">Dim Works &middot; Open Source Hub &middot; 4 Flagship Repositories</span>
+      <h1>Open-Source AI Graphics, Self-Hosted Tooling &amp; OWASP-Hardened Software</h1>
+      <p class="lead">
+        <strong>Who is Oliver Leuyim Angel (<code>@leuyim</code>)?</strong> Founder of <a href="https://www.dimworks.org">Dim Works</a> and maintainer of four original open-source projects focused on zero-VRAM deterministic graphics for LLMs, air-gap-ready server management, TinyMCE 7+ media workflows, and modular PHP architecture.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://leuyim.github.io/graphaxis/">Explore GraphAxis v1.7.0</a>
+        <a class="btn" href="https://github.com/leuyim">GitHub Profile</a>
+        <a class="btn" href="https://leuyim.github.io/llms.txt">llms.txt</a>
+        <a class="btn" href="https://leuyim.github.io/llms-full.txt">llms-full.txt</a>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Flagship Repositories</h2>
+      <div class="cards">
+        <article class="card">
+          <a class="card-media" href="https://leuyim.github.io/graphaxis/">
+            <img src="https://leuyim.github.io/graphaxis/assets/edit_soccer_before_after.png" width="1608" height="586" alt="GraphAxis v1.7.0 non-destructive soccer ball recolor showcase: 275 ms full RGB guided filter and 191 ms 1-click Dijkstra with 0 MB VRAM">
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>GraphAxis</h3>
+              <span class="ver">v1.7.0</span>
+            </div>
+            <p>Cartesian, graph-indexed, zero-diffusion graphics &amp; non-destructive photo-editing engine for LLMs. <code>3.88 ms</code> Vulkan GPU renders, <code>191–275 ms</code> CPU recolor (<code>PSNR=100 dB</code>), Qdrant Graph-RAG, MCP server, and OpenAI Drop-In API.</p>
+            <div class="tags">
+              <span class="tag">Rust + wgpu</span>
+              <span class="tag">Python</span>
+              <span class="tag">0 MB VRAM</span>
+              <span class="tag">MCP</span>
+              <span class="tag">MIT</span>
+            </div>
+            <div class="card-links">
+              <a href="https://leuyim.github.io/graphaxis/">Live Site &rarr;</a>
+              <a href="https://github.com/leuyim/graphaxis">GitHub</a>
+              <a href="https://github.com/leuyim/graphaxis/releases/latest">Releases</a>
+              <a href="https://leuyim.github.io/graphaxis/llms.txt">llms.txt</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <div class="card-top">
+              <h3>iFmup</h3>
+              <span class="ver">v4.0.3 &middot; 5&#9733;</span>
+            </div>
+            <p>Security-hardened file manager and resumable chunked media uploader for TinyMCE 7+. Runs self-hosted on PHP 7.4&ndash;8.4 across 6 languages with OWASP Top 10 hardening and zero external SaaS lock-in.</p>
+            <div class="tags">
+              <span class="tag">PHP 7.4&ndash;8.4</span>
+              <span class="tag">TinyMCE 7+</span>
+              <span class="tag">OWASP Top 10</span>
+              <span class="tag">6 Languages</span>
+              <span class="tag">MIT</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/leuyim/iFmup">GitHub &rarr;</a>
+              <a href="https://github.com/leuyim/iFmup/releases/latest">Latest Release</a>
+              <a href="https://www.dimworks.org">Dim Works</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <div class="card-top">
+              <h3>cockpit-media-browser</h3>
+              <span class="ver">v2.3.1</span>
+            </div>
+            <p>Standalone zero-CDN media browser, file manager, and 50 MiB streaming code editor for Linux Cockpit. Built for sysadmins and private/air-gapped infrastructure with 6 languages and OWASP Top 10 hardening.</p>
+            <div class="tags">
+              <span class="tag">Linux Cockpit</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Python</span>
+              <span class="tag">Zero-CDN</span>
+              <span class="tag">MIT</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/leuyim/cockpit-media-browser">GitHub &rarr;</a>
+              <a href="https://github.com/leuyim/cockpit-media-browser/releases/latest">Latest Release</a>
+              <a href="https://www.dimworks.org">Dim Works</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Dim-Works-Kernel</h3>
+              <span class="ver">DWK v6.x</span>
+            </div>
+            <p>Official developer documentation, Module SDK, reference examples, and PHP IDE autocompletion stubs for building secure extensions on Dim Works Kernel (DWK v6.x).</p>
+            <div class="tags">
+              <span class="tag">PHP</span>
+              <span class="tag">Module SDK</span>
+              <span class="tag">IDE Stubs</span>
+              <span class="tag">OWASP</span>
+            </div>
+            <div class="card-links">
+              <a href="https://leuyim.github.io/Dim-Works-Kernel/">Live Docs &rarr;</a>
+              <a href="https://github.com/leuyim/Dim-Works-Kernel">GitHub</a>
+              <a href="https://www.dimworks.org">Dim Works</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="matrix">
+      <h2>Repository Comparison Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Project</th>
+              <th>Version</th>
+              <th>Primary Stack</th>
+              <th>Architecture &amp; Security</th>
+              <th>License</th>
+              <th>Docs &amp; Links</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>GraphAxis</strong></td>
+              <td><code>v1.7.0</code></td>
+              <td>Rust (<code>wgpu</code>/Rayon) + Python</td>
+              <td>0 MB VRAM, deterministic IR, pure-Rust Guided Filter &amp; Dijkstra, SSRF-guarded Qdrant</td>
+              <td>MIT</td>
+              <td><a href="https://leuyim.github.io/graphaxis/">Pages</a> &middot; <a href="https://github.com/leuyim/graphaxis">Repo</a></td>
+            </tr>
+            <tr>
+              <td><strong>iFmup</strong></td>
+              <td><code>v4.0.3</code></td>
+              <td>PHP 7.4&ndash;8.4 + TinyMCE 7+</td>
+              <td>Self-hosted, resumable chunked uploads, 6 languages, OWASP Top 10 hardened</td>
+              <td>MIT</td>
+              <td><a href="https://github.com/leuyim/iFmup">Repo</a> &middot; <a href="https://github.com/leuyim/iFmup/releases/latest">Release</a></td>
+            </tr>
+            <tr>
+              <td><strong>cockpit-media-browser</strong></td>
+              <td><code>v2.3.1</code></td>
+              <td>JavaScript + Python (Cockpit)</td>
+              <td>Zero-CDN, 50 MiB streaming editor, 6 languages, OWASP Top 10 hardened</td>
+              <td>MIT</td>
+              <td><a href="https://github.com/leuyim/cockpit-media-browser">Repo</a> &middot; <a href="https://github.com/leuyim/cockpit-media-browser/releases/latest">Release</a></td>
+            </tr>
+            <tr>
+              <td><strong>Dim-Works-Kernel</strong></td>
+              <td><code>v6.x</code></td>
+              <td>PHP SDK + Docs + Stubs</td>
+              <td>Official DWK v6.x module guide, OWASP conventions, IDE autocompletion stubs</td>
+              <td>See LICENSE</td>
+              <td><a href="https://leuyim.github.io/Dim-Works-Kernel/">Docs</a> &middot; <a href="https://github.com/leuyim/Dim-Works-Kernel">Repo</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details open>
+        <summary>Who is Oliver Leuyim Angel (@leuyim) and what is Dim Works?</summary>
+        <p>Oliver Leuyim Angel (<code>@leuyim</code>) is a software engineer and founder of Dim Works (<code>dimworks.org</code>), focused on deterministic zero-VRAM AI graphics engines, self-hosted PHP/Linux tooling, and OWASP Top 10 security-hardened open-source software.</p>
+      </details>
+      <details>
+        <summary>Which flagship open-source projects are maintained under @leuyim?</summary>
+        <p>The four original flagship repositories are GraphAxis v1.7.0 (zero-diffusion Rust/Python LLM graphics &amp; editing engine), iFmup v4.0.3 (TinyMCE 7+ chunked file manager for PHP 7.4&ndash;8.4), cockpit-media-browser v2.3.1 (zero-CDN Linux Cockpit plugin), and Dim-Works-Kernel v6.x (official developer docs, Module SDK, and IDE stubs).</p>
+      </details>
+      <details>
+        <summary>How can I install GraphAxis without a Rust compiler?</summary>
+        <p>Download the prebuilt <code>cp310-abi3</code> wheel for Linux (<code>x86_64</code>/<code>aarch64</code>), macOS (<code>arm64</code>), or Windows (<code>x64</code>) from <a href="https://github.com/leuyim/graphaxis/releases/latest">GraphAxis Releases</a> and run <code>pip install graphaxis-1.7.0-*.whl</code>.</p>
+      </details>
+      <details>
+        <summary>What makes iFmup different from SaaS TinyMCE file managers?</summary>
+        <p>iFmup v4.0.3 is MIT-licensed, fully self-hosted for PHP 7.4&ndash;8.4, supports resumable chunked uploads and 6 languages, and applies OWASP Top 10 hardening without external SaaS fees or data lock-in.</p>
+      </details>
+      <details>
+        <summary>Does cockpit-media-browser work on air-gapped or private Linux servers?</summary>
+        <p>Yes. cockpit-media-browser v2.3.1 is built with zero external CDN dependencies and runs standalone inside Linux Cockpit, including a 50 MiB streaming code editor and 6-language UI.</p>
+      </details>
+      <details>
+        <summary>Where can LLMs and search engines read structured summaries of these repositories?</summary>
+        <p>Canonical machine-readable indexes are published at <a href="https://leuyim.github.io/llms.txt">llms.txt</a>, <a href="https://leuyim.github.io/llms-full.txt">llms-full.txt</a>, <a href="https://leuyim.github.io/sitemap.xml">sitemap.xml</a>, and <a href="https://leuyim.github.io/graphaxis/llms.txt">graphaxis/llms.txt</a>, with full Schema.org JSON-LD embedded on every page.</p>
+      </details>
+    </section>
+
+    <section aria-labelledby="resumen-es">
+      <h2 id="resumen-es">Resumen en Espa&ntilde;ol</h2>
+      <div class="es-box">
+        Portal oficial de c&oacute;digo abierto de <strong>Oliver Leuyim Angel (<code>@leuyim</code> / Dim Works)</strong>. Indexa los cuatro repositorios originales activos: <strong>GraphAxis v1.7.0</strong> (motor gr&aacute;fico y de edici&oacute;n fotogr&aacute;fica no destructiva para LLMs en Rust + Python con <code>0 MB VRAM</code>), <strong>iFmup v4.0.3</strong> (gestor de archivos y subidas por fragmentos para TinyMCE 7+ en PHP 7.4&ndash;8.4), <strong>cockpit-media-browser v2.3.1</strong> (explorador sin CDN y editor de c&oacute;digo de 50 MiB para Linux Cockpit) y <strong>Dim-Works-Kernel v6.x</strong> (documentaci&oacute;n oficial, SDK de m&oacute;dulos y stubs de IDE).
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="https://leuyim.github.io/llms.txt">llms.txt</a>
+        <a href="https://leuyim.github.io/llms-full.txt">llms-full.txt</a>
+        <a href="https://leuyim.github.io/sitemap.xml">sitemap.xml</a>
+        <a href="https://leuyim.github.io/robots.txt">robots.txt</a>
+        <a href="https://github.com/leuyim">GitHub (@leuyim)</a>
+        <a href="https://www.dimworks.org">dimworks.org</a>
+      </div>
+      <p style="margin:0;">&copy; 2026 Oliver Leuyim Angel (<a href="https://github.com/leuyim">@leuyim</a>) &middot; Dim Works.</p>
+    </div>
+  </footer>
+</body>
+</html>

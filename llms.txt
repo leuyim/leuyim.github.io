@@ -1,0 +1,15 @@
+# Oliver Leuyim Angel (@leuyim) — Dim Works Open Source
+
+> Official index of flagship open-source software, AI graphics engines, security-hardened plugins, and developer SDKs created and maintained by Oliver Leuyim Angel (`@leuyim`) at [Dim Works](https://www.dimworks.org).
+
+## Flagship Repositories
+- [GraphAxis v1.7.0](https://github.com/leuyim/graphaxis): Cartesian, graph-indexed, zero-diffusion graphics & non-destructive photo-editing engine for LLMs (Rust `wgpu`/Rayon + Python, `0 MB VRAM`, RGB Guided Filter, full-res Dijkstra, Qdrant Graph-RAG, MCP server, OpenAI Drop-In API, MIT). [Docs](https://leuyim.github.io/graphaxis/) · [llms.txt](https://leuyim.github.io/graphaxis/llms.txt)
+- [iFmup v4.0.3](https://github.com/leuyim/iFmup): Security-hardened file manager & resumable chunked media uploader for TinyMCE 7+ (PHP 7.4–8.4, 6 languages, OWASP Top 10 hardened, MIT, 5 stars). [Latest Release](https://github.com/leuyim/iFmup/releases/latest)
+- [cockpit-media-browser v2.3.1](https://github.com/leuyim/cockpit-media-browser): Standalone zero-CDN media browser, file manager, and 50 MiB streaming code editor for Linux Cockpit (JavaScript + Python, 6 languages, OWASP Top 10 hardened, MIT). [Latest Release](https://github.com/leuyim/cockpit-media-browser/releases/latest)
+- [Dim-Works-Kernel (DWK v6.x)](https://github.com/leuyim/Dim-Works-Kernel): Official developer documentation, Module SDK, and IDE stubs for Dim Works Kernel (PHP). [Live Docs](https://leuyim.github.io/Dim-Works-Kernel/)
+
+## Full Technical Context
+- [llms-full.txt](https://leuyim.github.io/llms-full.txt): Consolidated technical reference with verified benchmarks, install snippets, OWASP Top 10 hardening details, and canonical citation URLs.
+- [sitemap.xml](https://leuyim.github.io/sitemap.xml): XML sitemap covering all flagship hubs and LLM context files.
+- [GitHub Profile](https://github.com/leuyim): `@leuyim`
+- [Dim Works](https://www.dimworks.org): Organization website
