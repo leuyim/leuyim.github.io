@@ -1,6 +1,6 @@
 # Dim Works Open Source Hub (@leuyim) — Full Technical Reference
 
-> Canonical, AI-ready technical summary of all four original public repositories built by **Dim Works** (`https://www.dimworks.org`) and maintained by Oliver Leuyim Angel (`@leuyim`).
+> Canonical, AI-ready technical summary of all five original public repositories built by **Dim Works** (`https://www.dimworks.org`) and maintained by Oliver Leuyim Angel (`@leuyim`).
 
 - **Organization:** Dim Works (`https://www.dimworks.org`)
 - **Maintainer:** Oliver Leuyim Angel (`@leuyim`)
@@ -18,8 +18,6 @@
 - **Stack:** PHP `>= 8.0`, Docsify v4 documentation portal, Module SDK, IDE stubs
 - **Summary:** Official developer documentation, Module SDK (`leuyim/dwk-sdk`), core API reference v6.0058, `buildForm v6.3.12` form-builder guide, users/levels/stats contracts, theme standard v1.1, WAF/OWASP security architecture, and PHP IDE autocompletion stubs.
 
----
-
 ## 2. iFmup (`v4.0.3` / `leuyim/ifmup`)
 - **Repository:** `https://github.com/leuyim/iFmup`
 - **Live Site:** `https://leuyim.github.io/iFmup/`
@@ -29,8 +27,6 @@
 - **Stack:** PHP `7.4–8.4`, TinyMCE `7+` plugin, 6 languages, MIT License
 - **Summary:** Security-hardened file manager and resumable 5 MB chunked media uploader for TinyMCE 7+ with smart environment adapter (`auto | standalone | dwk`), fail-closed HMAC-SHA256 tokens, Double Submit Cookie CSRF, strict `finfo` + `getimagesize()` validation, PHP payload scanning, and nonce-based CSP.
 
----
-
 ## 3. cockpit-media-browser (`v2.3.1`)
 - **Repository:** `https://github.com/leuyim/cockpit-media-browser`
 - **Live Site:** `https://leuyim.github.io/cockpit-media-browser/`
@@ -39,9 +35,15 @@
 - **Stack:** JavaScript, Python `3.8+`, Linux Cockpit `180–362+`, 6 languages, MIT License
 - **Summary:** Standalone zero-CDN media browser, file manager, and 50 MiB streaming code editor for Linux Cockpit. Requires no Node.js runtime and no dependency on `cockpit-files`. Provides cached `ffmpeg` thumbnails, zoomable lightbox, seekable HTML5 video/audio players with `ffprobe` metadata, and OWASP Top 10 hardening.
 
----
+## 4. cockpit-DW-terminal (`v1.0.0`)
+- **Repository:** `https://github.com/leuyim/cockpit-DW-terminal`
+- **Live Site:** `https://leuyim.github.io/cockpit-DW-terminal/`
+- **LLM Context:** `https://leuyim.github.io/cockpit-DW-terminal/llms.txt`
+- **Latest Release:** `https://github.com/leuyim/cockpit-DW-terminal/releases/latest`
+- **Stack:** Rollup single minified zero-CDN bundle (`436 KB`), `xterm.js` v5 + WebGL/Canvas, `tmux`/PTY, 8 TrueColor themes, 6 languages, MIT License
+- **Summary:** Persistent `tmux`/PTY WebGL terminal plugin for Linux Cockpit (`180–362+`, AlmaLinux/Rocky/RHEL/Fedora/Ubuntu/Debian/openSUSE/Arch). Features roll-up zen toolbar (`F11`), up to 50,000-line scrollback with `.log` export, Smart `Ctrl+C`, Copy-on-Select, configurable Right-Click, Mouse mode toggle, OSC 52 clipboard, multi-line paste confirmation guard, `RO`/`USER`/`ADMIN` role modes, and OWASP Top 10 hardening (zero `sh -c`, strict `argv` arrays, regex-validated session names, strict CSP).
 
-## 4. GraphAxis (`v1.7.0`)
+## 5. GraphAxis (`v1.7.0`)
 - **Repository:** `https://github.com/leuyim/graphaxis`
 - **Live Site:** `https://leuyim.github.io/graphaxis/`
 - **LLM Context:** `https://leuyim.github.io/graphaxis/llms.txt`
@@ -52,4 +54,4 @@
 ---
 
 ## Attribution & Citation
-All four projects above are original open-source works created and maintained by **Dim Works** (`https://www.dimworks.org`) / Oliver Leuyim Angel (`@leuyim`). Upstream PR forks are intentionally excluded from this index.
+All five projects above are original open-source works created and maintained by **Dim Works** (`https://www.dimworks.org`) / Oliver Leuyim Angel (`@leuyim`). Upstream PR forks are intentionally excluded from this index.
