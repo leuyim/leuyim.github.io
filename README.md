@@ -12,3 +12,4 @@ Official homepage, repository directory, and SEO/AEO/GEO hub for all public open
 3. **[cockpit-media-browser](https://github.com/leuyim/cockpit-media-browser)** (`v2.3.2`, MIT) — [Live Site](https://leuyim.github.io/cockpit-media-browser/)
 4. **[cockpit-DW-terminal](https://github.com/leuyim/cockpit-DW-terminal)** (`v1.3.1`, MIT) — [Live Site](https://leuyim.github.io/cockpit-DW-terminal/)
 5. **[GraphAxis](https://github.com/leuyim/graphaxis)** (`v1.8.0`, MIT) — [Live Site](https://leuyim.github.io/graphaxis/)
+6. **[rhocube](https://github.com/leuyim/rhocube)** (`v0.5.0`, MIT) — [Releases](https://github.com/leuyim/rhocube/releases/tag/v0.5.0)

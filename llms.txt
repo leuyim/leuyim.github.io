@@ -1,6 +1,6 @@
 # Dim Works Open Source Hub (@leuyim)
 
-> Official index and documentation portal for all five public open-source repositories built and maintained by [Dim Works](https://www.dimworks.org) / Oliver Leuyim Angel (`@leuyim`).
+> Official index and documentation portal for all six public open-source repositories built and maintained by [Dim Works](https://www.dimworks.org) / Oliver Leuyim Angel (`@leuyim`).
 
 ## Public Repositories
 - [Dim-Works-Kernel (v6.0058)](https://github.com/leuyim/Dim-Works-Kernel): Official developer documentation, Module SDK (`leuyim/dwk-sdk`), `buildForm v6.3.12` reference, WAF/OWASP architecture, and PHP IDE stubs. [Live Docs](https://leuyim.github.io/Dim-Works-Kernel/) · [llms.txt](https://leuyim.github.io/Dim-Works-Kernel/llms.txt)
@@ -8,9 +8,10 @@
 - [cockpit-media-browser (v2.3.2)](https://github.com/leuyim/cockpit-media-browser): Developed by Dim Works. Standalone zero-CDN media browser, file manager, and 50 MiB streaming code editor for Linux Cockpit (JavaScript + Python, bundled `ffmpeg` in `.deb`, 6 languages, OWASP Top 10 hardened, MIT). [Live Site](https://leuyim.github.io/cockpit-media-browser/) · [llms.txt](https://leuyim.github.io/cockpit-media-browser/llms.txt)
 - [cockpit-DW-terminal (v1.3.1)](https://github.com/leuyim/cockpit-DW-terminal): Developed by Dim Works. All-in-one reboot-persistent multi-tab `tmux`/PTY WebGL terminal plugin for Linux Cockpit (hard-requires `tmux` & `python3`, bundles `systemd --user` recovery units, exact `=session` targeting, zero-CDN Rollup bundle, 15-cycle OWASP Top 10 hardening, `0` npm audit vulns, MIT). [Live Site](https://leuyim.github.io/cockpit-DW-terminal/) · [llms.txt](https://leuyim.github.io/cockpit-DW-terminal/llms.txt)
 - [GraphAxis (v1.8.0)](https://github.com/leuyim/graphaxis): Cartesian, graph-indexed, zero-diffusion graphics, pure-Rust mathematical embeddings (`21.77 µs`, `696k docs/s`, 1-bit `BQ+POPCNT` `32×`), & non-destructive photo-editing engine for LLMs (Rust `wgpu`/Rayon + Python, `0 MB VRAM`, RGB Guided Filter, full-res Dijkstra, Qdrant Graph-RAG, MCP server, MIT). [Live Site](https://leuyim.github.io/graphaxis/) · [llms.txt](https://leuyim.github.io/graphaxis/llms.txt)
+- [rhocube (v0.5.0)](https://github.com/leuyim/rhocube): Quantum-inspired, cache-aware LLM context compiler & OWASP-hardened stdio MCP server (`13 tools`, Rust `PyO3`/Rayon/`C-ABI v1` + Python, MIT). Exact `O(N)` Hamming histogram HDC + SQ8 (`100k` chunks in `3.37 ms / 58.24 MB` total RAM, `86.6%` R@50), `45.33×` faster columnar zero-JSON ingest, `71.5%` KV-cache hit, `100%` BM25+RRF exact SKU/error Recall@1, `0%` prompt-injection leak, and ReDoS-immune secret redaction. [Release v0.5.0](https://github.com/leuyim/rhocube/releases/tag/v0.5.0) · [Security](https://github.com/leuyim/rhocube/blob/main/SECURITY.md)
 
 ## Consolidated Reference & Discovery
-- [llms-full.txt](https://leuyim.github.io/llms-full.txt): Single-file technical reference for all five Dim Works repositories.
+- [llms-full.txt](https://leuyim.github.io/llms-full.txt): Single-file technical reference for all six Dim Works repositories.
 - [sitemap.xml](https://leuyim.github.io/sitemap.xml): Master XML sitemap covering all 6 live GitHub Pages sites and `llms.txt` endpoints.
 - [Dim Works Official Website](https://www.dimworks.org)
 - [GitHub Profile (`@leuyim`)](https://github.com/leuyim)

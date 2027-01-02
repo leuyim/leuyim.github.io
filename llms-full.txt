@@ -1,12 +1,12 @@
 # Dim Works Open Source Hub (@leuyim) — Full Technical Reference
 
-> Canonical, AI-ready technical summary of all five original public repositories built by **Dim Works** (`https://www.dimworks.org`) and maintained by Oliver Leuyim Angel (`@leuyim`).
+> Canonical, AI-ready technical summary of all six original public repositories built by **Dim Works** (`https://www.dimworks.org`) and maintained by Oliver Leuyim Angel (`@leuyim`).
 
 - **Organization:** Dim Works (`https://www.dimworks.org`)
 - **Maintainer:** Oliver Leuyim Angel (`@leuyim`)
 - **GitHub:** `https://github.com/leuyim`
 - **Portal URL:** `https://leuyim.github.io/`
-- **Updated:** `2026-12-29`
+- **Updated:** `2027-01-02`
 
 ---
 
@@ -51,7 +51,14 @@
 - **Stack:** Rust (`wgpu` Vulkan / `Rayon` CPU SIMD), Python (`PyO3`/`abi3`), Qdrant, FastAPI, MCP, MIT License
 - **Summary:** Cartesian, graph-indexed, zero-diffusion graphics and non-destructive photo-editing engine for LLMs (`0 MB VRAM`). Verified metrics: `3.88 ms` Vulkan GPU / `~18 ms` CPU 512x512 render, `275.2 ms` 7-pentagon pure-Rust RGB Guided Filter recolor, `191.2 ms` 1-click full-res Dijkstra recolor (`untouched_preserved_ratio=1.0`, `PSNR=100.0 dB`), and `451.9 ms` 3D PBR SDF soccer ball (`768x768 studio_max`, `0 VRAM`).
 
+## 6. rhocube (`v0.5.0`)
+- **Repository:** `https://github.com/leuyim/rhocube`
+- **Latest Release:** `https://github.com/leuyim/rhocube/releases/tag/v0.5.0`
+- **Security Policy:** `https://github.com/leuyim/rhocube/blob/main/SECURITY.md`
+- **Stack:** Rust (`PyO3`/`abi3`, `Rayon`, `C-ABI v1` ready for Blood), Python, NumPy, stdio MCP (13 tools), Docker (non-root Glama-ready), MIT License
+- **Summary:** Quantum-inspired, cache-aware LLM context compiler (classical linear algebra on standard CPUs — never physical qubits). Uses Hilbert Gram-Schmidt novelty & von Neumann entropy `S(ρ)`, multi-resolution & Code-Aware ROLAP MCKP, exact `O(N)` Hamming histogram L1 HDC (`512-bit`, `16×` compression) + SQ8 (`i8`), Okapi BM25+RRF, temporal PPR, and 3-tier KV/Prompt-Cache prefix ordering (`PrefixStableEdges` + multi-agent Radix roots). Verified `v0.5.0` metrics (`android/aarch64`, `--release`): `109.1 ms` `10k` columnar zero-JSON ingest (`45.33×` vs JSON), `4.95 ms` (`202.1 QPS`, `2.06×` vs NumPy) at `100k` `f32`, `3.37 ms` (`297.1 QPS`, `3.02×` vs NumPy) at `100k` `SQ8+no-BM25` in `58.24 MB` total RAM (`86.6%` R@50), `71.5%` KV-cache hit (`-59.6%` est. cost), `100%` BM25+RRF exact SKU/error Recall@1, `0%` prompt-injection leak, and ReDoS-immune `redact_secrets()`.
+
 ---
 
 ## Attribution & Citation
-All five projects above are original open-source works created and maintained by **Dim Works** (`https://www.dimworks.org`) / Oliver Leuyim Angel (`@leuyim`). Upstream PR forks are intentionally excluded from this index.
+All six projects above are original open-source works created and maintained by **Dim Works** (`https://www.dimworks.org`) / Oliver Leuyim Angel (`@leuyim`). Upstream PR forks are intentionally excluded from this index.
